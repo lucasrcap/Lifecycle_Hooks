@@ -1,0 +1,1 @@
+Projeto que mostra como funcionam alguns dos "lifecycle hooks" do Angular, disponível no curso da [Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/)
